@@ -1,35 +1,25 @@
 <div align="center">
 
-<img src="./header.svg" alt="Achmad Syamsul Arifin" width="100%" />
+<img src="./assets/header.svg" alt="Achmad Syamsul Arifin" width="100%" />
 
-<h1>Hi, saya Syasul 👋</h1>
+<a href="https://inxdvi.com"><img src="https://img.shields.io/badge/Founder-INXDVI-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="INXDVI" /></a>
+<a href="https://taqtix.id"><img src="https://img.shields.io/badge/Co--Founder-TAQTIX-10b981?style=for-the-badge&logo=ticket&logoColor=white" alt="TAQTIX" /></a>
+<img src="https://img.shields.io/badge/Base-Malang%2C%20Indonesia-1f2937?style=for-the-badge" alt="Location" />
 
-<p>
-  <b>Software Engineer & Tech Founder</b> · Malang, Indonesia 🇮🇩<br/>
-  Membangun sistem web <i>enterprise</i>, aplikasi mobile, otomasi berbasis AI, dan IoT <i>off-grid</i>.
-</p>
-
-<p>
-  <a href="https://inxdvi.com"><img src="https://img.shields.io/badge/Founder-INXDVI-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="INXDVI" /></a>
-  <a href="https://taqtix.id"><img src="https://img.shields.io/badge/Co--Founder-TAQTIX-10b981?style=for-the-badge&logo=ticket&logoColor=white" alt="TAQTIX" /></a>
-  <img src="https://img.shields.io/badge/Base-Malang%2C%20Indonesia-1f2937?style=for-the-badge" alt="Location" />
-</p>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=syasul&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 🧭 Tentang Saya
+<p align="center">
+  Membangun arsitektur aplikasi web <i>enterprise</i>, aplikasi mobile lintas platform,<br/>
+  otomatisasi <i>workflow</i> berbasis AI, dan perangkat keras IoT <i>off-grid</i>.
+</p>
 
-- 🏗️ Merancang arsitektur aplikasi web skala bisnis: ERP, platform tiket, portal booking
-- 📱 Mengembangkan aplikasi mobile lintas platform dengan Flutter
-- 🤖 Membangun pipeline otomasi dengan Local LLM (Ollama) di Linux VPS
-- 📡 Bereksperimen dengan hardware: komunikasi LoRa mesh tanpa sinyal seluler
-- 🌱 Sedang fokus: *scalable backend, queue/worker architecture, dan AI workflow*
-
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Selected Ventures & Systems
 
@@ -64,50 +54,52 @@
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
+<img src="./assets/stack.svg" width="100%" alt="Laravel, PHP, Node.js, PostgreSQL, MySQL, Redis, Nginx, Flutter, Dart, Python, Ollama, ESP32, C++, LoRa, Linux, Cloudflare" />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syasul/syasul/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syasul/syasul/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/syasul/syasul/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 📊 Stats
+
 <div align="center">
 
-**Web & Database**
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=syasul&theme=tokyonight&hide_border=true&background=0B1220" alt="GitHub streak" />
 
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,tailwind,alpinejs,vite,mysql,postgres,redis&theme=dark" alt="Web & Database" />
+<br/>
 
-**Mobile, AI & IoT**
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,python,selenium,arduino,cpp&theme=dark" alt="Mobile, AI & IoT" />
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,cloudflare,git,github,postman,vscode&theme=dark" alt="DevOps & Tools" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=syasul&theme=tokyonight" alt="Repos per language" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=syasul&theme=tokyonight" alt="Most commit language" />
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=syasul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syasul&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=syasul&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://inxdvi.com"><img src="https://img.shields.io/badge/Website-inxdvi.com-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="mailto:EMAIL_KAMU@domain.com"><img src="https://img.shields.io/badge/Email-Hubungi%20Saya-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/USERNAME_KAMU"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/USERNAME_KAMU"><img src="https://img.shields.io/badge/Instagram-Follow-e4405f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://inxdvi.com"><img src="https://img.shields.io/badge/Website-inxdvi.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:EMAIL_KAMU@domain.com"><img src="https://img.shields.io/badge/Email-Hubungi%20Saya-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/USERNAME_KAMU"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/USERNAME_KAMU"><img src="https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <sub>💬 Terbuka untuk diskusi proyek, kolaborasi, dan kerja sama pengembangan sistem.</sub>
 
 </div>
+
+<img src="./assets/footer.svg" width="100%" alt="" />

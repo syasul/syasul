@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="Tech stack">
+  <defs>
+    <style>.chip { font: 600 15px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }</style>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.08" stop-color="#fff"/><stop offset="0.92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="1000" height="120" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#m)">
+    <g transform="translate(0,12)"><g>
+      <animateTransform attributeName="transform" type="translate" from="0" to="-1193" dur="26s" repeatCount="indefinite"/>
+      <g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#ff2d20" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#ff2d20"/><text x="34" y="24.5" class="chip">Laravel</text></g>
+<g transform="translate(122,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#8892bf" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#8892bf"/><text x="34" y="24.5" class="chip">PHP 8.4</text></g>
+<g transform="translate(244,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#6cc24a" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#6cc24a"/><text x="34" y="24.5" class="chip">Node.js</text></g>
+<g transform="translate(366,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#4f8ac9" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#4f8ac9"/><text x="34" y="24.5" class="chip">PostgreSQL</text></g>
+<g transform="translate(516,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f29111" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f29111"/><text x="34" y="24.5" class="chip">MySQL</text></g>
+<g transform="translate(620,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#dc382d" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#dc382d"/><text x="34" y="24.5" class="chip">Redis</text></g>
+<g transform="translate(724,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#22c55e" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22c55e"/><text x="34" y="24.5" class="chip">Nginx</text></g>
+<g transform="translate(828,0)"><rect width="117" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Tailwind</text></g>
+<g transform="translate(959,0)"><rect width="126" height="38" rx="19" fill="#111b30" stroke="#77c1d2" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#77c1d2"/><text x="34" y="24.5" class="chip">Alpine.js</text></g>
+<g transform="translate(1099,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#a78bfa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#a78bfa"/><text x="34" y="24.5" class="chip">Vite</text></g>
+<g transform="translate(1193,0)"><g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#ff2d20" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#ff2d20"/><text x="34" y="24.5" class="chip">Laravel</text></g>
+<g transform="translate(122,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#8892bf" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#8892bf"/><text x="34" y="24.5" class="chip">PHP 8.4</text></g>
+<g transform="translate(244,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#6cc24a" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#6cc24a"/><text x="34" y="24.5" class="chip">Node.js</text></g>
+<g transform="translate(366,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#4f8ac9" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#4f8ac9"/><text x="34" y="24.5" class="chip">PostgreSQL</text></g>
+<g transform="translate(516,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f29111" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f29111"/><text x="34" y="24.5" class="chip">MySQL</text></g>
+<g transform="translate(620,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#dc382d" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#dc382d"/><text x="34" y="24.5" class="chip">Redis</text></g>
+<g transform="translate(724,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#22c55e" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22c55e"/><text x="34" y="24.5" class="chip">Nginx</text></g>
+<g transform="translate(828,0)"><rect width="117" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Tailwind</text></g>
+<g transform="translate(959,0)"><rect width="126" height="38" rx="19" fill="#111b30" stroke="#77c1d2" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#77c1d2"/><text x="34" y="24.5" class="chip">Alpine.js</text></g>
+<g transform="translate(1099,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#a78bfa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#a78bfa"/><text x="34" y="24.5" class="chip">Vite</text></g>
+</g><g transform="translate(2386,0)"><g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#ff2d20" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#ff2d20"/><text x="34" y="24.5" class="chip">Laravel</text></g>
+<g transform="translate(122,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#8892bf" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#8892bf"/><text x="34" y="24.5" class="chip">PHP 8.4</text></g>
+<g transform="translate(244,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#6cc24a" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#6cc24a"/><text x="34" y="24.5" class="chip">Node.js</text></g>
+<g transform="translate(366,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#4f8ac9" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#4f8ac9"/><text x="34" y="24.5" class="chip">PostgreSQL</text></g>
+<g transform="translate(516,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f29111" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f29111"/><text x="34" y="24.5" class="chip">MySQL</text></g>
+<g transform="translate(620,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#dc382d" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#dc382d"/><text x="34" y="24.5" class="chip">Redis</text></g>
+<g transform="translate(724,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#22c55e" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22c55e"/><text x="34" y="24.5" class="chip">Nginx</text></g>
+<g transform="translate(828,0)"><rect width="117" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Tailwind</text></g>
+<g transform="translate(959,0)"><rect width="126" height="38" rx="19" fill="#111b30" stroke="#77c1d2" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#77c1d2"/><text x="34" y="24.5" class="chip">Alpine.js</text></g>
+<g transform="translate(1099,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#a78bfa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#a78bfa"/><text x="34" y="24.5" class="chip">Vite</text></g>
+</g>
+    </g></g>
+    <g transform="translate(0,66)"><g>
+      <animateTransform attributeName="transform" type="translate" from="-1064" to="0" dur="23s" repeatCount="indefinite"/>
+      <g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Flutter</text></g>
+<g transform="translate(122,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22d3ee"/><text x="34" y="24.5" class="chip">Dart</text></g>
+<g transform="translate(216,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#facc15" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#facc15"/><text x="34" y="24.5" class="chip">Python</text></g>
+<g transform="translate(329,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#e5e7eb" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#e5e7eb"/><text x="34" y="24.5" class="chip">Ollama</text></g>
+<g transform="translate(442,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">ESP32</text></g>
+<g transform="translate(546,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#60a5fa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#60a5fa"/><text x="34" y="24.5" class="chip">C++</text></g>
+<g transform="translate(631,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#34d399" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#34d399"/><text x="34" y="24.5" class="chip">LoRa</text></g>
+<g transform="translate(725,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#fbbf24" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fbbf24"/><text x="34" y="24.5" class="chip">Linux</text></g>
+<g transform="translate(829,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#fb923c" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fb923c"/><text x="34" y="24.5" class="chip">Cloudflare</text></g>
+<g transform="translate(979,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">Git</text></g>
+<g transform="translate(1064,0)"><g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Flutter</text></g>
+<g transform="translate(122,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22d3ee"/><text x="34" y="24.5" class="chip">Dart</text></g>
+<g transform="translate(216,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#facc15" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#facc15"/><text x="34" y="24.5" class="chip">Python</text></g>
+<g transform="translate(329,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#e5e7eb" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#e5e7eb"/><text x="34" y="24.5" class="chip">Ollama</text></g>
+<g transform="translate(442,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">ESP32</text></g>
+<g transform="translate(546,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#60a5fa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#60a5fa"/><text x="34" y="24.5" class="chip">C++</text></g>
+<g transform="translate(631,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#34d399" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#34d399"/><text x="34" y="24.5" class="chip">LoRa</text></g>
+<g transform="translate(725,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#fbbf24" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fbbf24"/><text x="34" y="24.5" class="chip">Linux</text></g>
+<g transform="translate(829,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#fb923c" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fb923c"/><text x="34" y="24.5" class="chip">Cloudflare</text></g>
+<g transform="translate(979,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">Git</text></g>
+</g><g transform="translate(2128,0)"><g transform="translate(0,0)"><rect width="108" height="38" rx="19" fill="#111b30" stroke="#38bdf8" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#38bdf8"/><text x="34" y="24.5" class="chip">Flutter</text></g>
+<g transform="translate(122,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#22d3ee"/><text x="34" y="24.5" class="chip">Dart</text></g>
+<g transform="translate(216,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#facc15" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#facc15"/><text x="34" y="24.5" class="chip">Python</text></g>
+<g transform="translate(329,0)"><rect width="99" height="38" rx="19" fill="#111b30" stroke="#e5e7eb" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#e5e7eb"/><text x="34" y="24.5" class="chip">Ollama</text></g>
+<g transform="translate(442,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">ESP32</text></g>
+<g transform="translate(546,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#60a5fa" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#60a5fa"/><text x="34" y="24.5" class="chip">C++</text></g>
+<g transform="translate(631,0)"><rect width="80" height="38" rx="19" fill="#111b30" stroke="#34d399" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#34d399"/><text x="34" y="24.5" class="chip">LoRa</text></g>
+<g transform="translate(725,0)"><rect width="90" height="38" rx="19" fill="#111b30" stroke="#fbbf24" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fbbf24"/><text x="34" y="24.5" class="chip">Linux</text></g>
+<g transform="translate(829,0)"><rect width="136" height="38" rx="19" fill="#111b30" stroke="#fb923c" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#fb923c"/><text x="34" y="24.5" class="chip">Cloudflare</text></g>
+<g transform="translate(979,0)"><rect width="71" height="38" rx="19" fill="#111b30" stroke="#f87171" stroke-opacity="0.55"/><circle cx="20" cy="19" r="5" fill="#f87171"/><text x="34" y="24.5" class="chip">Git</text></g>
+</g>
+    </g></g>
+  </g>
+</svg>
