@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110" role="img" aria-label="Ngobrol yuk, inxdvi.com">
+<defs><style>.h{font-family:'Arial Rounded MT Bold','Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:900} .s{font-family:'Arial Rounded MT Bold','Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:700}</style></defs>
+<g transform="translate(440 55)">
+  <rect x="-230" y="-30" width="470" height="70" rx="35" fill="#1f2937"/>
+  <g><rect x="-240" y="-40" width="470" height="70" rx="35" fill="#ffd166" stroke="#1f2937" stroke-width="4"/>
+  <text x="-5" y="-1" text-anchor="middle" class="h" font-size="28" fill="#1f2937">Ada proyek? Ngobrol yuk</text>
+  <text x="-5" y="18" text-anchor="middle" class="s" font-size="15" fill="#4b5563">inxdvi.com</text>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-3 -4;0 0" dur="1.8s" repeatCount="indefinite"/></g>
+</g>
+</svg>

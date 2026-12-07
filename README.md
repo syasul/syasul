@@ -1,9 +1,16 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="syasul@malang: developer di Malang, co-founder TAQTIX, founder INXDVI" width="100%" />
+  <img src="./assets/hero.svg" alt="Halo, saya Syasul. Developer di Malang, co-founder TAQTIX, founder INXDVI." width="100%" />
 </p>
 
-Saya Achmad Syamsul Arifin, biasa dipanggil Syasul. Sehari-hari membangun sistem untuk bisnis lewat [TAQTIX](https://taqtix.id) dan [INXDVI](https://inxdvi.com), dan di luar jam kerja suka utak-atik server dan hardware.
+<p align="center">
+  Saya membangun sistem untuk bisnis lewat <a href="https://taqtix.id"><b>TAQTIX</b></a> (platform tiket online) dan <a href="https://inxdvi.com"><b>INXDVI</b></a> (ERP, portal booking, aplikasi mobile).<br/>
+  Di luar itu, suka utak-atik server, AI lokal, dan jaringan LoRa tanpa sinyal HP.
+</p>
 
-**Pakai tiap hari:** Laravel · Node.js · PostgreSQL · Redis · Flutter · Python · C++ · Linux + Nginx
+<p align="center">
+  <img src="./assets/stack.svg" alt="Tech stack: Laravel, PHP, Node.js, Python, PostgreSQL, MySQL, Redis, Tailwind, Alpine.js, Vite, Flutter, Dart, Linux, Nginx, ESP32, C++, LoRa, Ollama" width="100%" />
+</p>
 
-**Kontak:** [inxdvi.com](https://inxdvi.com)
+<p align="center">
+  <a href="https://inxdvi.com"><img src="./assets/contact.svg" alt="Ada proyek? Ngobrol yuk - inxdvi.com" width="100%" /></a>
+</p>
